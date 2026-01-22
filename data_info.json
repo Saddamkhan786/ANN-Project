@@ -1,0 +1,36 @@
+{
+    "n_districts": 84,
+    "n_features": 91,
+    "train_size": 56,
+    "val_size": 15,
+    "test_size": 13,
+    "feature_names": [
+        "TOTAL",
+        "EARLY_CHILDHOOD",
+        "PRIMARY_LEVEL",
+        "LOWER_SECONDARY",
+        "UPPER_SECONDARY",
+        "SLC_SEE_EQUIVALENT",
+        "INTERMEDIATE_EQUIVALENT",
+        "GRADUATE_EQUIVALENT",
+        "POST_GRADUATE_EQUIVALENT",
+        "OTHER",
+        "NO_LEVEL",
+        "LEVEL_NOT_STATED",
+        "TOTAL_HOUSEHOLDS",
+        "WITHOUT_ANY_AMENITIES",
+        "AT_LEAST_ONE_AMENITY",
+        "RADIO",
+        "TELEVISION",
+        "LANDLINE_TELEPHONE",
+        "MOBILE_PHONE_ORDINARY",
+        "MOBILE_PHONE_SMART"
+    ],
+    "target_variable": "Migration_Rate",
+    "target_stats": {
+        "min": 0.033771951768649625,
+        "max": 1.0,
+        "mean": 0.3805112402172592,
+        "std": 0.23324938550962437
+    }
+}

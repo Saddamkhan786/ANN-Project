@@ -1,0 +1,162 @@
+{
+    "project_info": {
+        "name": "Nepal Migration Prediction using MLP",
+        "author": "Md Saddam Khan",
+        "student_id": "250093",
+        "date": "2026-01-22 15:29:48",
+        "python_version": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+        "tensorflow_version": "2.20.0"
+    },
+    "data_info": {
+        "n_districts": 84,
+        "n_features": 91,
+        "train_size": 56,
+        "val_size": 15,
+        "test_size": 13,
+        "feature_names": [
+            "TOTAL",
+            "EARLY_CHILDHOOD",
+            "PRIMARY_LEVEL",
+            "LOWER_SECONDARY",
+            "UPPER_SECONDARY",
+            "SLC_SEE_EQUIVALENT",
+            "INTERMEDIATE_EQUIVALENT",
+            "GRADUATE_EQUIVALENT",
+            "POST_GRADUATE_EQUIVALENT",
+            "OTHER",
+            "NO_LEVEL",
+            "LEVEL_NOT_STATED",
+            "TOTAL_HOUSEHOLDS",
+            "WITHOUT_ANY_AMENITIES",
+            "AT_LEAST_ONE_AMENITY",
+            "RADIO",
+            "TELEVISION",
+            "LANDLINE_TELEPHONE",
+            "MOBILE_PHONE_ORDINARY",
+            "MOBILE_PHONE_SMART"
+        ],
+        "target_variable": "Migration_Rate",
+        "target_stats": {
+            "min": 0.033771951768649625,
+            "max": 1.0,
+            "mean": 0.3805112402172592,
+            "std": 0.23324938550962437
+        }
+    },
+    "best_model": {
+        "architecture": "wide",
+        "parameters": 56577,
+        "performance": {
+            "mse": 0.05432715077255332,
+            "rmse": 0.23308185423269936,
+            "mae": 0.16366052149876864,
+            "r2": 0.2820747805535979
+        }
+    },
+    "all_models_performance": {
+        "standard": {
+            "mse": 0.05820530172237275,
+            "rmse": 0.2412577495592064,
+            "mae": 0.145368740587986,
+            "r2": 0.23082559240176848
+        },
+        "deep": {
+            "mse": 0.06715401331210194,
+            "rmse": 0.259140914006457,
+            "mae": 0.1795821450465819,
+            "r2": 0.11256969934535177
+        },
+        "wide": {
+            "mse": 0.05432715077255332,
+            "rmse": 0.23308185423269936,
+            "mae": 0.16366052149876864,
+            "r2": 0.2820747805535979
+        },
+        "regularized": {
+            "mse": 0.06065726487198458,
+            "rmse": 0.24628695635779127,
+            "mae": 0.17091957932415863,
+            "r2": 0.1984232639669613
+        },
+        "shallow": {
+            "mse": 0.07287424524800709,
+            "rmse": 0.26995230180164625,
+            "mae": 0.226560144703984,
+            "r2": 0.036977684865112104
+        }
+    },
+    "top_features": [
+        {
+            "Feature": "NOT_STATED",
+            "Importance": 0.0896247923374176
+        },
+        {
+            "Feature": "WASHING_MACHINE",
+            "Importance": 0.08147013187408447
+        },
+        {
+            "Feature": "Region_Far_Western",
+            "Importance": 0.07101105153560638
+        },
+        {
+            "Feature": "PROFESSIONALS",
+            "Importance": 0.06866368651390076
+        },
+        {
+            "Feature": "Region_Central",
+            "Importance": 0.06414107978343964
+        },
+        {
+            "Feature": "AGRICULTURE_FORESTRY_FISHERY",
+            "Importance": 0.0637797862291336
+        },
+        {
+            "Feature": "COMPUTER_LAPTOP",
+            "Importance": 0.06240600720047951
+        },
+        {
+            "Feature": "OTHER_COUNTRY",
+            "Importance": 0.05943826586008072
+        },
+        {
+            "Feature": "SAARC_EXCEPT_INDIA",
+            "Importance": 0.05925142019987106
+        },
+        {
+            "Feature": "REFRIGERATOR",
+            "Importance": 0.05511071905493736
+        }
+    ],
+    "risk_assessment": {
+        "total_districts": 84,
+        "average_migration_rate": 33.585262298583984
+    },
+    "files_generated": {
+        "models": [
+            "best_migration_model.h5",
+            "migration_mlp_standard.h5",
+            "migration_mlp_deep.h5",
+            "migration_mlp_wide.h5",
+            "migration_mlp_regularized.h5",
+            "migration_mlp_shallow.h5"
+        ],
+        "results": [
+            "data_info.json",
+            "final_report.json",
+            "feature_importance.csv",
+            "feature_importance_plot.png",
+            "migration_risk_assessment.csv",
+            "migration_risk_map.png",
+            "predictions_standard.csv",
+            "predictions_deep.csv",
+            "predictions_wide.csv",
+            "predictions_regularized.csv",
+            "predictions_shallow.csv",
+            "plots_standard.png",
+            "plots_deep.png",
+            "plots_wide.png",
+            "plots_regularized.png",
+            "plots_shallow.png"
+        ]
+    }
+}
